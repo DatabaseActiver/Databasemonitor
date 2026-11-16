@@ -42,3 +42,4 @@ jobs:
           done < <(echo "$PROJECTS_JSON" | jq -c '.[]')
 
           exit $FAILED
+1
